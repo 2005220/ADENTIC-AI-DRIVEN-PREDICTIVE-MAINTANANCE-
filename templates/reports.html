@@ -1,0 +1,84 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<div class="container-fluid py-4 px-lg-5">
+    <div class="d-flex justify-content-between align-items-baseline mb-5">
+        <div>
+            <div class="text-secondary fw-bold small mb-1" style="font-size: 0.6rem; letter-spacing: 0.3em;">
+                HISTORICAL_ARCHIVE // DATA_BLOCKS</div>
+            <h1 class="display-5 mb-0 text-white brand-font">MAINTENANCE <span
+                    style="color: var(--titanium-dark);">LOGS</span></h1>
+            <p class="text-secondary small font-orbitron">SECURE_STORAGE // ACCESS: <span
+                    class="gold-accent">VERIFIED</span></p>
+        </div>
+        <div class="glass-panel px-4 py-3 border-secondary border-opacity-10">
+            <span class="text-secondary fw-bold small tracking-widest" style="font-size: 0.6rem;">INDEXED_RECORDS: <span
+                    class="text-white">{{ logs|length }}</span></span>
+        </div>
+    </div>
+
+    <div class="glass-panel overflow-hidden border-0" style="background: rgba(0,0,0,0.1);">
+        <div class="table-responsive">
+            <table class="table table-dark table-hover mb-0 align-middle"
+                style="background: transparent; border-color: var(--titanium-border) !important;">
+                <thead style="background: rgba(148, 163, 184, 0.05);">
+                    <tr>
+                        <th class="ps-4 py-4 text-secondary fw-bold small"
+                            style="font-size: 0.6rem; letter-spacing: 0.2em;">BLOCK_ID</th>
+                        <th class="py-4 text-secondary fw-bold small" style="font-size: 0.6rem; letter-spacing: 0.2em;">
+                            TIMESTAMP</th>
+                        <th class="py-4 text-secondary fw-bold small" style="font-size: 0.6rem; letter-spacing: 0.2em;">
+                            FAIL_PROB (%)</th>
+                        <th class="py-4 text-secondary fw-bold small" style="font-size: 0.6rem; letter-spacing: 0.2em;">
+                            EST_RUL</th>
+                        <th class="py-4 text-secondary fw-bold small" style="font-size: 0.6rem; letter-spacing: 0.2em;">
+                            HEALTH_STATUS</th>
+                        <th class="pe-4 py-4 text-end text-secondary fw-bold small"
+                            style="font-size: 0.6rem; letter-spacing: 0.2em;">EXPORT_OPS</th>
+                    </tr>
+                </thead>
+                <tbody style="border-top: none;">
+                    {% for log in logs %}
+                    <tr class="border-secondary border-opacity-10">
+                        <td class="ps-4 font-monospace text-secondary small" style="font-size: 0.7rem;">#{{
+                            "%.4d"|format(log.id) }}</td>
+                        <td class="text-secondary small" style="font-family: 'Inter'; font-size: 0.75rem;">{{
+                            log.timestamp }}</td>
+                        <td>
+                            <div class="d-flex align-items-center gap-3" style="max-width: 150px;">
+                                <div class="progress flex-grow-1"
+                                    style="height: 3px; background: rgba(255,255,255,0.05);">
+                                    <div class="progress-bar {% if log.failure_prob > 0.7 %}bg-rose{% elif log.failure_prob > 0.4 %}bg-amber{% else %}bg-secondary{% endif %}"
+                                        role="progressbar" style="width: {{ log.failure_prob * 100 }}%"></div>
+                                </div>
+                                <span
+                                    class="fw-bold {% if log.failure_prob > 0.7 %}text-rose{% elif log.failure_prob > 0.4 %}text-amber{% else %}text-secondary{% endif %}"
+                                    style="font-family: 'Inter'; font-size: 0.7rem;">
+                                    {{ "%.1f"|format(log.failure_prob * 100) }}%
+                                </span>
+                            </div>
+                        </td>
+                        <td class="text-white fw-bold" style="font-family: 'Bebas Neue'; font-size: 1rem;">{{
+                            "%.0f"|format(log.rul) }} <span class="small text-secondary fw-normal"
+                                style="font-size: 0.6rem;">HRS</span></td>
+                        <td>
+                            <span
+                                class="badge {% if log.status == 'Critical' %}bg-rose bg-opacity-10 text-rose border-rose border-opacity-25{% else %}bg-secondary bg-opacity-10 text-secondary border-secondary border-opacity-25{% endif %} px-3 py-1 fw-bold"
+                                style="font-size: 0.55rem; letter-spacing: 0.1em; border: 1px solid;">
+                                {{ log.status|upper }}
+                            </span>
+                        </td>
+                        <td class="pe-4 text-end">
+                            <a href="/download/report/{{ log.id }}" class="btn btn-primary py-1 px-3"
+                                style="font-size: 0.6rem; padding: 0.4rem 1rem;">
+                                PDF_EXPORT
+                            </a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}

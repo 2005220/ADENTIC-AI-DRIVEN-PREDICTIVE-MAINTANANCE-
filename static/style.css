@@ -1,0 +1,213 @@
+/* 
+   TITANIUM INDUSTRIAL OS // DESIGN SYSTEM v5.0
+   Agentic Predictive Maintenance UI
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Bebas+Neue&family=Orbitron:wght@400;700&display=swap');
+
+:root {
+    --bg-dark: #07090b;
+    --bg-card: rgba(255, 255, 255, 0.03);
+    --border-glass: rgba(255, 255, 255, 0.08);
+    --text-primary: #e2e8f0;
+    --text-secondary: #94a3b8;
+    --titanium-primary: #4fd1c5;
+    --titanium-glow: rgba(79, 209, 197, 0.3);
+    --accent-red: #f43f5e;
+    --accent-gold: #fbbf24;
+    --radius-lg: 16px;
+    --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+    background: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+/* Glass Panels */
+.glass-panel {
+    background: var(--bg-card);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.6);
+    transition: var(--transition);
+}
+
+.glass-panel:hover {
+    border-color: rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Typography */
+.brand-font {
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 0.05em;
+}
+
+.metric-font {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.tracking-widest {
+    letter-spacing: 0.25em;
+}
+
+/* Buttons */
+.btn-titanium {
+    background: var(--titanium-primary);
+    color: var(--bg-dark);
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 0.8rem 2rem;
+    transition: var(--transition);
+    box-shadow: 0 0 15px var(--titanium-glow);
+}
+
+.btn-titanium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px var(--titanium-glow);
+    filter: brightness(1.1);
+}
+
+/* Progress Bars */
+.progress {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    height: 8px;
+}
+
+.bg-titanium {
+    background-color: var(--titanium-primary) !important;
+}
+
+.bg-rose {
+    background-color: var(--accent-red) !important;
+}
+
+.bg-amber {
+    background-color: var(--accent-gold) !important;
+}
+
+/* Animations */
+@keyframes glowPulse {
+    0% {
+        opacity: 0.6;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.6;
+    }
+}
+
+.status-glow {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    animation: glowPulse 2s infinite;
+}
+
+/* Glass Panels - Enhanced */
+.glass-panel-holographic {
+    background: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(79, 209, 197, 0.2);
+    border-radius: 32px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(79, 209, 197, 0.1) inset;
+}
+
+.glass-panel-depth {
+    background: rgba(10, 20, 30, 0.7);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(79, 209, 197, 0.15);
+    border-radius: 28px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(79, 209, 197, 0.1) inset;
+    transition: var(--transition);
+}
+
+.glass-panel-depth:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 30px 60px -12px rgba(79, 209, 197, 0.2), 0 0 0 1px rgba(79, 209, 197, 0.3) inset;
+}
+
+/* Cyber Typography */
+.gradient-text {
+    background: linear-gradient(135deg, var(--titanium-primary) 0%, #a3e4d5 50%, var(--titanium-primary) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% auto;
+    animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+    to {
+        background-position: 200% center;
+    }
+}
+
+/* Premium Inputs */
+.neo-input {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(79, 209, 197, 0.1);
+    border-radius: 16px;
+    padding: 12px 16px;
+    color: var(--titanium-primary);
+    font-size: 16px;
+    transition: var(--transition);
+}
+
+.neo-input:focus {
+    outline: none;
+    border-color: var(--titanium-primary);
+    box-shadow: 0 0 15px rgba(79, 209, 197, 0.2);
+}
+
+/* Cyber Buttons */
+.btn-cyber {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: transparent;
+    border: 1px solid rgba(79, 209, 197, 0.3);
+    border-radius: 40px;
+    color: var(--titanium-primary);
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: var(--transition);
+}
+
+.btn-cyber:hover {
+    background: rgba(79, 209, 197, 0.1);
+    border-color: var(--titanium-primary);
+    box-shadow: 0 0 30px rgba(79, 209, 197, 0.2);
+    color: var(--titanium-primary);
+}
+
+.btn-cyber-primary {
+    background: rgba(79, 209, 197, 0.15);
+    border-color: var(--titanium-primary);
+}
+
+/* Navbar Customization */
+.navbar {
+    background: rgba(7, 9, 11, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-glass);
+}

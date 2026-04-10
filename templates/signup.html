@@ -1,0 +1,42 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<div class="container-fluid py-5 px-lg-5 d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+    <div class="glass-panel p-5" style="max-width: 450px; width: 100%;">
+        <div class="text-center mb-4">
+            <div class="text-info fw-bold small tracking-widest mb-2">OPERATOR_REGISTRATION</div>
+            <h2 class="brand-font text-white display-6">SYS_<span class="text-info">SIGNUP</span></h2>
+        </div>
+
+        {% if error %}
+        <div
+            class="alert alert-danger bg-danger bg-opacity-10 border-danger border-opacity-25 text-danger small mb-4 py-2">
+            {{ error }}
+        </div>
+        {% endif %}
+
+        <form method="POST">
+            <div class="mb-4">
+                <label class="form-label text-secondary small fw-bold tracking-widest">ASSIGN_IDENTIFICATION</label>
+                <input type="text" name="username"
+                    class="form-control bg-dark text-info border-secondary border-opacity-25 py-2"
+                    placeholder="e.g. OPERATOR_02" required>
+            </div>
+            <div class="mb-4">
+                <label class="form-label text-secondary small fw-bold tracking-widest">DEFINE_PROTOCOL_KEY</label>
+                <input type="password" name="password"
+                    class="form-control bg-dark text-info border-secondary border-opacity-25 py-2"
+                    placeholder="••••••••" required>
+            </div>
+
+            <button type="submit" class="btn btn-titanium w-100 py-3 brand-font mb-4">ENROLL_OPERATOR</button>
+
+            <div class="text-center">
+                <p class="text-secondary small mb-0">
+                    ALREADY_ENROLLED? <a href="/login" class="text-info text-decoration-none">RESTORE_UPLINK</a>
+                </p>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

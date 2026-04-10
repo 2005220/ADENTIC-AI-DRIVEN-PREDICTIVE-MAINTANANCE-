@@ -1,0 +1,23 @@
+{
+    "admin": {
+        "password": "scrypt:32768:8:1$Mta3VBoAQ75pmXFf$ab68cee8c30a2ca08a7163f48b61364884ff2ecc8125d8147d5c97c0ff9ae9148a2527a1866119e9dabe29327cc6307c220bc6e2faf87823e60dae34344d4d43"
+    },
+    "zinna": {
+        "password": "scrypt:32768:8:1$8jklwJMi70RXEEtR$fb80e174f6cdb0475fc295a44ed8e85605ed22eb88f428d51c309456fef618252d348dc27b8cd7f266ef568f0a49467afe03f0e0fd1a6b7dc677b2cb94568a1e"
+    },
+    "jeeva": {
+        "password": "scrypt:32768:8:1$OFN4QjgFnvmVXkDO$eb0dbb80baa17b92498c3a1131e98939d379c1da39ab29f154d68b5e5f6e4979c703a9bee76206a24c4508dde87362b7c11c91162537d8e9d3ade45d4bc1bc95"
+    },
+    "max": {
+        "password": "scrypt:32768:8:1$NwHcWH0Bse68JQqh$ca258982453025281a7b3295e0f873261345025d62fcc1f9cb2d9b7fea75bdc30e49ad5295434fe76826a78ea05e89d98a06c4f2f55c7c4fb8976d4c7bf1c8ab"
+    },
+    "admin12": {
+        "password": "scrypt:32768:8:1$b1M1wefzqYbEjC78$099d27ed99763b06932d38e2d3b70901a59674dbb510bae408068f1754926ed6529ffbe4041eac115355f12fee11ca265a5014dcfc863a459eb98cc8785f2caa"
+    },
+    "rohitrangaraju23cse@srishakthi.ac.in": {
+        "password": "scrypt:32768:8:1$EWQ2h8l8x2neudPe$2e6f4025bfb7c444de3e86daf3c7cc6dd6398c7a6ea48afbacb7114ef1a3f089fa48c5e8faadc408db5480b57584dea826ce04eb0cea6a4e1da0de2029811a15"
+    },
+    "admin2005": {
+        "password": "scrypt:32768:8:1$ckERITZTwRoIGrmG$f9c1bad4a2225e473023afdad44ce54b0e44b5268aefa634281f6ab7d04b92ee948fa292673fe327c8661dde8a6b2f1d95a5877dec204bc0e23f9dfc65202358"
+    }
+}

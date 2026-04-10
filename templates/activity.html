@@ -1,0 +1,47 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<div class="container">
+    <h1 class="mb-4">Agent Activity Logs</h1>
+
+    {% if history %}
+    {% for run in history %}
+    <div class="card mb-4 shadow-sm">
+        <div class="card-header d-flex justify-content-between align-items-center bg-transparent border-secondary">
+            <span class="text-secondary">{{ run.timestamp }}</span>
+            <span class="badge {% if run.status == 'Critical' %}badge-critical{% else %}badge-normal{% endif %}">
+                {{ run.status }}
+            </span>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-4">
+                    <p class="mb-1 text-secondary">Sensor Snapshot:</p>
+                    <ul class="list-unstyled">
+                        <li>Temp: {{ "%.2f"|format(run.sensor_input.temperature) }}°C</li>
+                        <li>Vib: {{ "%.2f"|format(run.sensor_input.vibration) }}</li>
+                        <li>Prob: {{ "%.1f"|format(run.predictions.failure_probability * 100) }}%</li>
+                    </ul>
+                </div>
+                <div class="col-md-8">
+                    <p class="mb-1 text-secondary">Reasoning Chain:</p>
+                    <div class="agent-log">
+                        {% for step in run.agent_steps %}
+                        <div class="mb-2">
+                            <span class="text-primary fw-bold">[{{ step.agent }}]</span>:
+                            <span class="text-light">{{ step.output }}</span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+    {% else %}
+    <div class="text-center py-5">
+        <p class="text-secondary">No activity recorded yet. Run a simulation from the Dashboard.</p>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,62 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-5">
+        <div>
+            <div class="text-info fw-bold small mb-1 tracking-widest">HISTORICAL_ARCHIVE // DATA_BLOCKS</div>
+            <h1 class="display-5 text-white brand-font">MAINTENANCE_<span class="text-info">HISTORY</span></h1>
+        </div>
+        <div class="glass-panel px-4 py-3">
+            <span class="text-secondary fw-bold small">TOTAL_RECORDS:</span>
+            <span class="text-info brand-font ms-2">{{ logs|length }}</span>
+        </div>
+    </div>
+
+    <div class="glass-panel overflow-hidden">
+        <div class="table-responsive">
+            <table class="table table-dark table-hover mb-0 align-middle">
+                <thead class="bg-dark bg-opacity-50">
+                    <tr>
+                        <th class="ps-4 py-4 text-secondary small tracking-widest">BLOCK_ID</th>
+                        <th class="py-4 text-secondary small tracking-widest">TIMESTAMP</th>
+                        <th class="py-4 text-secondary small tracking-widest">HEALTH_IDX</th>
+                        <th class="py-4 text-secondary small tracking-widest">STATUS</th>
+                        <th class="pe-4 py-4 text-end text-secondary small tracking-widest">DOWNLINK</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for log in logs %}
+                    <tr class="border-secondary border-opacity-10">
+                        <td class="ps-4 font-monospace text-secondary small">#{{ log.id|string|truncate(8, True, '') }}
+                        </td>
+                        <td class="text-white small">{{ log.timestamp }}</td>
+                        <td class="fs-5 text-info metric-font">{{ log.predictions.health_score|round(1) }}%</td>
+                        <td>
+                            <span
+                                class="badge {% if log.maintenance_plan.priority == 'Critical' %}bg-rose{% elif log.maintenance_plan.priority == 'High' %}bg-amber{% else %}bg-secondary{% endif %} opacity-75">
+                                {{ log.maintenance_plan.priority|upper }}
+                            </span>
+                        </td>
+                        <td class="pe-4 text-end">
+                            <div class="d-flex gap-2 justify-content-end">
+                                <a href="/download/report/{{ log.id }}"
+                                    class="btn btn-outline-secondary btn-sm rounded-pill px-3">TXT</a>
+                                <a href="/download/pdf/{{ log.id }}"
+                                    class="btn btn-info btn-sm rounded-pill px-3">EXPORT_PDF</a>
+                            </div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                    {% if not logs %}
+                    <tr>
+                        <td colspan="5" class="py-5 text-center text-secondary opacity-50 italic">No maintenance data
+                            archived yet.</td>
+                    </tr>
+                    {% endif %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}

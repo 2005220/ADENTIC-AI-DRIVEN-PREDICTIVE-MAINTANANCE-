@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TITANIUM // Agentic Predictive Maintenance</title>
+    <!-- CSS Bundles -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    {% block extra_css %}{% endblock %}
+    <!-- Dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg py-3 sticky-top">
+        <div class="container-fluid px-lg-5">
+            <a class="navbar-brand d-flex align-items-center" href="/">
+                <div class="d-flex flex-column">
+                    <span class="brand-font fs-3 fw-bold text-white">TITANIUM <span class="text-info">AI</span></span>
+                    <span class="text-secondary fw-bold brand-font"
+                        style="font-size: 0.6rem; letter-spacing: 0.3em; margin-top: -5px;">INDUSTRIAL_PROTOCOL_v5</span>
+                </div>
+            </a>
+            <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center gap-4">
+                    <li class="nav-item"><a class="nav-link text-secondary fw-bold small brand-font"
+                            href="/">OVERVIEW</a></li>
+                    {% if session.get('user') %}
+                    <li class="nav-item"><a class="nav-link text-secondary fw-bold small brand-font"
+                            href="/dashboard">CONTROL_CENTER</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary fw-bold small brand-font"
+                            href="/reports">ARCHIVE</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link text-danger fw-bold small brand-font" href="/logout">LOGOUT</a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="btn btn-titanium px-4 py-2 brand-font" style="font-size: 0.7rem;"
+                            href="/dashboard">SYSTEM_INIT</a>
+                    </li>
+                    {% else %}
+                    <li class="nav-item"><a class="nav-link text-secondary fw-bold small brand-font"
+                            href="/login">LOGIN</a></li>
+                    <li class="nav-item">
+                        <a class="btn btn-outline-info px-4 py-2 brand-font" style="font-size: 0.7rem;"
+                            href="/signup">SIGN_UP</a>
+                    </li>
+                    {% endif %}
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="min-vh-100">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="py-5 mt-5 border-top border-secondary border-opacity-10">
+        <div class="container-fluid px-lg-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 text-center text-lg-start mb-4 mb-lg-0">
+                    <div class="brand-font fs-5 text-white">TITANIUM <span class="text-secondary opacity-50">Industrial
+                            Agentic AI</span></div>
+                    <div class="text-secondary small fw-bold mt-1" style="font-size: 0.65rem; letter-spacing: 0.1em;">©
+                        2026 AUTONOMOUS MAINTENANCE ARCHITECTURE // SECURE_NODE_01</div>
+                </div>
+                <div class="col-lg-6 text-center text-lg-end">
+                    <div class="d-inline-flex gap-4">
+                        <span class="text-secondary small fw-bold" style="font-size: 0.6rem;">UPLINK_ENCRYPTED</span>
+                        <span class="text-secondary small fw-bold" style="font-size: 0.6rem;">MODEL_RF_RF_v5.2</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    {% block scripts %}{% endblock %}
+</body>
+
+</html>

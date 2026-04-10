@@ -1,0 +1,3370 @@
+[
+    {
+        "id": 1772294009,
+        "timestamp": "2026-02-28 07:53:29",
+        "sensor_data": {
+            "temperature": 71.84836123694873,
+            "vibration": 0.6905749094405877,
+            "pressure": 88.62576896668615,
+            "hours": 4985.052145317181
+        },
+        "predictions": {
+            "failure_probability": 0.97,
+            "health_score": 3.0,
+            "remaining_useful_life": 1850.1434689433124
+        },
+        "maintenance_plan": {
+            "priority": "Critical",
+            "schedule": "Immediate Shutdown Required",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 3.0% Health. Remaining useful life: 1850 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Critical\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Critical priority. Action required Immediate Shutdown Required."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772294068,
+        "timestamp": "2026-02-28 07:54:28",
+        "sensor_data": {
+            "temperature": 75.88317206484577,
+            "vibration": 0.6015982653825087,
+            "pressure": 96.22691670933256,
+            "hours": 320.4844240535794
+        },
+        "predictions": {
+            "failure_probability": 0.01,
+            "health_score": 99.0,
+            "remaining_useful_life": 2361.1831318062304
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 99.0% Health. Remaining useful life: 2361 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772372278,
+        "timestamp": "2026-03-01 05:37:58",
+        "sensor_data": {
+            "temperature": 95.7335980324986,
+            "vibration": 0.5676967686923382,
+            "pressure": 90.13248169221794,
+            "hours": 3491.047709894749
+        },
+        "predictions": {
+            "failure_probability": 0.79,
+            "health_score": 21.0,
+            "remaining_useful_life": 1916.9955323711845
+        },
+        "maintenance_plan": {
+            "priority": "High",
+            "schedule": "Within 48 Hours",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant."
+            ],
+            "spare_parts": [
+                "Coolant Pump (CP-02)"
+            ],
+            "downtime_est": "2-4 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 21.0% Health. Remaining useful life: 1917 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: High\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n\nSPARE PARTS:\nCoolant Pump (CP-02)\n\nESTIMATED DOWNTIME: 2-4 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned High priority. Action required Within 48 Hours."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 2-4 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772372316,
+        "timestamp": "2026-03-01 05:38:36",
+        "sensor_data": {
+            "temperature": 56.22330632042909,
+            "vibration": 0.5097720140651408,
+            "pressure": 85.65345434772986,
+            "hours": 1869.2661590710825
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 2715.6987336639468
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 2716 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772372473,
+        "timestamp": "2026-03-01 05:41:13",
+        "sensor_data": {
+            "temperature": 75.0,
+            "vibration": 0.6,
+            "pressure": 110.0,
+            "hours": 2500.0
+        },
+        "predictions": {
+            "failure_probability": 0.05,
+            "health_score": 95.0,
+            "remaining_useful_life": 2126.4207872772085
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 95.0% Health. Remaining useful life: 2126 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772372491,
+        "timestamp": "2026-03-01 05:41:31",
+        "sensor_data": {
+            "temperature": 77.57507710047305,
+            "vibration": 0.5789343059645962,
+            "pressure": 100.56906753171404,
+            "hours": 4708.469369109072
+        },
+        "predictions": {
+            "failure_probability": 0.75,
+            "health_score": 25.0,
+            "remaining_useful_life": 1978.4594000556456
+        },
+        "maintenance_plan": {
+            "priority": "High",
+            "schedule": "Within 48 Hours",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 25.0% Health. Remaining useful life: 1978 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: High\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned High priority. Action required Within 48 Hours."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772372499,
+        "timestamp": "2026-03-01 05:41:39",
+        "sensor_data": {
+            "temperature": 75.0,
+            "vibration": 0.6,
+            "pressure": 110.0,
+            "hours": 2500.0
+        },
+        "predictions": {
+            "failure_probability": 0.05,
+            "health_score": 95.0,
+            "remaining_useful_life": 2126.4207872772085
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 95.0% Health. Remaining useful life: 2126 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772374612,
+        "timestamp": "2026-03-01 06:16:52",
+        "sensor_data": {
+            "temperature": 78.1286211883896,
+            "vibration": 0.5534784628143806,
+            "pressure": 109.75675138804208,
+            "hours": 3193.73909763643
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 2134.597095404097
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 2135 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772375661,
+        "timestamp": "2026-03-01 06:34:21",
+        "sensor_data": {
+            "temperature": 80.44160877069072,
+            "vibration": 0.3815071481694211,
+            "pressure": 106.86529879080328,
+            "hours": 2026.296811214688
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 2551.67709069934
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 2552 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772375689,
+        "timestamp": "2026-03-01 06:34:49",
+        "sensor_data": {
+            "temperature": 75.0,
+            "vibration": 0.6,
+            "pressure": 110.0,
+            "hours": 25000.0
+        },
+        "predictions": {
+            "failure_probability": 0.76,
+            "health_score": 24.0,
+            "remaining_useful_life": 1923.2243678736115
+        },
+        "maintenance_plan": {
+            "priority": "High",
+            "schedule": "Within 48 Hours",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 24.0% Health. Remaining useful life: 1923 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: High\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned High priority. Action required Within 48 Hours."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772375766,
+        "timestamp": "2026-03-01 06:36:06",
+        "sensor_data": {
+            "temperature": 67.82318796772779,
+            "vibration": 0.4949946082509712,
+            "pressure": 95.18998561664212,
+            "hours": 440.0310209304986
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 2697.862666441551
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 2698 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772375774,
+        "timestamp": "2026-03-01 06:36:14",
+        "sensor_data": {
+            "temperature": 66.48486515958692,
+            "vibration": 0.394189464530741,
+            "pressure": 96.4806914506388,
+            "hours": 1994.864579515492
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 2761.120537224708
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 2761 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772375782,
+        "timestamp": "2026-03-01 06:36:22",
+        "sensor_data": {
+            "temperature": 73.34456789987026,
+            "vibration": 0.7253410273655166,
+            "pressure": 86.69978616574814,
+            "hours": 3515.418413421068
+        },
+        "predictions": {
+            "failure_probability": 0.98,
+            "health_score": 2.0,
+            "remaining_useful_life": 1851.0102088904137
+        },
+        "maintenance_plan": {
+            "priority": "Critical",
+            "schedule": "Immediate Shutdown Required",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 2.0% Health. Remaining useful life: 1851 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Critical\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Critical priority. Action required Immediate Shutdown Required."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772376541,
+        "timestamp": "2026-03-01 06:49:01",
+        "sensor_data": {
+            "temperature": 62.367408434574834,
+            "vibration": 0.4255586447857894,
+            "pressure": 113.82702252965878,
+            "hours": 208.12412854322517
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 2905.197905512783
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 2905 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772376549,
+        "timestamp": "2026-03-01 06:49:09",
+        "sensor_data": {
+            "temperature": 59.422890710441,
+            "vibration": 0.6294391879405482,
+            "pressure": 107.5820523874994,
+            "hours": 1586.1008651614864
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 2432.396801252687
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 2432 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772376561,
+        "timestamp": "2026-03-01 06:49:21",
+        "sensor_data": {
+            "temperature": 68.13128355838641,
+            "vibration": 0.4033877896633121,
+            "pressure": 98.2485112630713,
+            "hours": 2482.250905113927
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 2678.88997821947
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 2679 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772376569,
+        "timestamp": "2026-03-01 06:49:29",
+        "sensor_data": {
+            "temperature": 64.77139972846732,
+            "vibration": 0.7821864759492541,
+            "pressure": 99.06993985950952,
+            "hours": 2601.7950027696675
+        },
+        "predictions": {
+            "failure_probability": 0.87,
+            "health_score": 13.0,
+            "remaining_useful_life": 1943.0295900473666
+        },
+        "maintenance_plan": {
+            "priority": "Critical",
+            "schedule": "Immediate Shutdown Required",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 13.0% Health. Remaining useful life: 1943 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Critical\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Critical priority. Action required Immediate Shutdown Required."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772376587,
+        "timestamp": "2026-03-01 06:49:47",
+        "sensor_data": {
+            "temperature": 90.75400798645438,
+            "vibration": 0.3505576641704353,
+            "pressure": 101.2853074210504,
+            "hours": 2664.6667175178404
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 2432.007744304684
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant."
+            ],
+            "spare_parts": [
+                "Coolant Pump (CP-02)"
+            ],
+            "downtime_est": "2-4 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 100.0% Health. Remaining useful life: 2432 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n\nSPARE PARTS:\nCoolant Pump (CP-02)\n\nESTIMATED DOWNTIME: 2-4 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 2-4 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772376608,
+        "timestamp": "2026-03-01 06:50:08",
+        "sensor_data": {
+            "temperature": 67.80328112162488,
+            "vibration": 0.4302695731184282,
+            "pressure": 100.00791938284895,
+            "hours": 4794.778243705226
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 2416.659288799261
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 2417 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772376817,
+        "timestamp": "2026-03-01 06:53:37",
+        "sensor_data": {
+            "temperature": 80.67116978895652,
+            "vibration": -0.36976962975373,
+            "pressure": 106.22239726573088,
+            "hours": 7372.829033853064
+        },
+        "predictions": {
+            "failure_probability": 0.01,
+            "health_score": 99.0,
+            "remaining_useful_life": 3408.108127482266
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 99.0% Health. Remaining useful life: 3408 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772376830,
+        "timestamp": "2026-03-01 06:53:50",
+        "sensor_data": {
+            "temperature": 68.70575680464272,
+            "vibration": 0.5461108881823454,
+            "pressure": 115.34782601594812,
+            "hours": 3647.396076840124
+        },
+        "predictions": {
+            "failure_probability": 0.03,
+            "health_score": 97.0,
+            "remaining_useful_life": 2256.837906525138
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 97.0% Health. Remaining useful life: 2257 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772376842,
+        "timestamp": "2026-03-01 06:54:02",
+        "sensor_data": {
+            "temperature": 75.58225953533793,
+            "vibration": 0.7476012162308879,
+            "pressure": 103.66584135348172,
+            "hours": 2831.469392994664
+        },
+        "predictions": {
+            "failure_probability": 0.93,
+            "health_score": 7.0,
+            "remaining_useful_life": 1847.9304366477945
+        },
+        "maintenance_plan": {
+            "priority": "Critical",
+            "schedule": "Immediate Shutdown Required",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 7.0% Health. Remaining useful life: 1848 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Critical\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Critical priority. Action required Immediate Shutdown Required."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772379139,
+        "timestamp": "2026-03-01 07:32:19",
+        "sensor_data": {
+            "temperature": 64.83847538317914,
+            "vibration": 0.6700785243784728,
+            "pressure": 92.80918357315772,
+            "hours": 3030.931117687996
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 5151.527230689927
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 5152 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772379148,
+        "timestamp": "2026-03-01 07:32:28",
+        "sensor_data": {
+            "temperature": 87.17244078021757,
+            "vibration": 0.1635323504132068,
+            "pressure": 91.24155014793833,
+            "hours": 7819.103529111601
+        },
+        "predictions": {
+            "failure_probability": 0.01,
+            "health_score": 99.0,
+            "remaining_useful_life": 4964.865878482851
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant."
+            ],
+            "spare_parts": [
+                "Coolant Pump (CP-02)"
+            ],
+            "downtime_est": "2-4 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 99.0% Health. Remaining useful life: 4965 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n\nSPARE PARTS:\nCoolant Pump (CP-02)\n\nESTIMATED DOWNTIME: 2-4 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 2-4 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772379158,
+        "timestamp": "2026-03-01 07:32:38",
+        "sensor_data": {
+            "temperature": 84.38187446132773,
+            "vibration": 0.9353801468181456,
+            "pressure": 138.75093501865294,
+            "hours": 4977.943490591468
+        },
+        "predictions": {
+            "failure_probability": 0.6202592592592593,
+            "health_score": 37.97407407407407,
+            "remaining_useful_life": 1617.908157243286
+        },
+        "maintenance_plan": {
+            "priority": "High",
+            "schedule": "Within 48 Hours",
+            "actions": [
+                "Perform alignment check and tighten structural bolts.",
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Main Bearing (MB-99)",
+                "Seal Kit (SK-401)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 38.0% Health. Remaining useful life: 1618 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: High\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Perform alignment check and tighten structural bolts.\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nMain Bearing (MB-99), Seal Kit (SK-401)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned High priority. Action required Within 48 Hours."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772379502,
+        "timestamp": "2026-03-01 07:38:22",
+        "sensor_data": {
+            "temperature": 64.23294754217002,
+            "vibration": 0.440217972997951,
+            "pressure": 83.90412452758316,
+            "hours": 4168.718549313702
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 5565.206874251723
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 5565 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772379508,
+        "timestamp": "2026-03-01 07:38:28",
+        "sensor_data": {
+            "temperature": 63.25483541061232,
+            "vibration": 0.8653327312145214,
+            "pressure": 143.68766656363076,
+            "hours": 5648.482207897851
+        },
+        "predictions": {
+            "failure_probability": 0.11158655462184873,
+            "health_score": 88.84134453781513,
+            "remaining_useful_life": 3562.329035691958
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Perform alignment check and tighten structural bolts.",
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Seal Kit (SK-401)",
+                "Main Bearing (MB-99)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 88.8% Health. Remaining useful life: 3562 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Perform alignment check and tighten structural bolts.\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nSeal Kit (SK-401), Main Bearing (MB-99)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772629985,
+        "timestamp": "2026-03-04 05:13:05",
+        "sensor_data": {
+            "temperature": 78.35962351583784,
+            "vibration": 1.0149406940334456,
+            "pressure": 98.59030628717844,
+            "hours": 6029.9149208174085
+        },
+        "predictions": {
+            "failure_probability": 0.17904811784113164,
+            "health_score": 82.09518821588684,
+            "remaining_useful_life": 3486.765587755651
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Perform alignment check and tighten structural bolts."
+            ],
+            "spare_parts": [
+                "Main Bearing (MB-99)"
+            ],
+            "downtime_est": "6-8 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 82.1% Health. Remaining useful life: 3487 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Perform alignment check and tighten structural bolts.\n\nSPARE PARTS:\nMain Bearing (MB-99)\n\nESTIMATED DOWNTIME: 6-8 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 6-8 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772630332,
+        "timestamp": "2026-03-04 05:18:52",
+        "sensor_data": {
+            "temperature": 85.0283053447817,
+            "vibration": 0.1818547056377383,
+            "pressure": 118.8176202278895,
+            "hours": 7334.365323833969
+        },
+        "predictions": {
+            "failure_probability": 0.005,
+            "health_score": 99.5,
+            "remaining_useful_life": 5138.645001795747
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant."
+            ],
+            "spare_parts": [
+                "Coolant Pump (CP-02)"
+            ],
+            "downtime_est": "2-4 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 99.5% Health. Remaining useful life: 5139 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n\nSPARE PARTS:\nCoolant Pump (CP-02)\n\nESTIMATED DOWNTIME: 2-4 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 2-4 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772630845,
+        "timestamp": "2026-03-04 05:27:25",
+        "sensor_data": {
+            "temperature": 75.57701935993659,
+            "vibration": 0.3160306444416555,
+            "pressure": 144.51037113508943,
+            "hours": 7499.695944332911
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 5245.094946141605
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Seal Kit (SK-401)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 100.0% Health. Remaining useful life: 5245 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nSeal Kit (SK-401)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1772630861,
+        "timestamp": "2026-03-04 05:27:41",
+        "sensor_data": {
+            "temperature": 84.42960190380998,
+            "vibration": -0.102743501299604,
+            "pressure": 160.27286936417806,
+            "hours": 7478.091947096779
+        },
+        "predictions": {
+            "failure_probability": 0.03,
+            "health_score": 97.0,
+            "remaining_useful_life": 5995.392094207405
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Seal Kit (SK-401)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 97.0% Health. Remaining useful life: 5995 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nSeal Kit (SK-401)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773149978,
+        "timestamp": "2026-03-10 19:09:38",
+        "sensor_data": {
+            "temperature": 64.66458958406083,
+            "vibration": 0.3947273458454269,
+            "pressure": 106.94910104725764,
+            "hours": 853.4843876802723
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 6223.475032232594
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 6223 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773150027,
+        "timestamp": "2026-03-10 19:10:27",
+        "sensor_data": {
+            "temperature": 68.23105643115926,
+            "vibration": 0.7979548836313695,
+            "pressure": 139.4892065321367,
+            "hours": 4519.007620623002
+        },
+        "predictions": {
+            "failure_probability": 0.005,
+            "health_score": 99.5,
+            "remaining_useful_life": 4648.939409313244
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Seal Kit (SK-401)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 99.5% Health. Remaining useful life: 4649 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nSeal Kit (SK-401)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773150046,
+        "timestamp": "2026-03-10 19:10:46",
+        "sensor_data": {
+            "temperature": 60.22962820279254,
+            "vibration": 0.2111853921528215,
+            "pressure": 103.90642074812538,
+            "hours": 6501.813072927535
+        },
+        "predictions": {
+            "failure_probability": 0.005,
+            "health_score": 99.5,
+            "remaining_useful_life": 5555.712782918244
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 99.5% Health. Remaining useful life: 5556 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773150052,
+        "timestamp": "2026-03-10 19:10:52",
+        "sensor_data": {
+            "temperature": 69.87742716063096,
+            "vibration": 0.1414226111222141,
+            "pressure": 122.2048851557904,
+            "hours": 1378.4594805673248
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 6472.340787502185
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 6472 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773150059,
+        "timestamp": "2026-03-10 19:10:59",
+        "sensor_data": {
+            "temperature": 88.40754997905753,
+            "vibration": 0.5545807524175772,
+            "pressure": 121.98525650801596,
+            "hours": 3407.695189585312
+        },
+        "predictions": {
+            "failure_probability": 0.005,
+            "health_score": 99.5,
+            "remaining_useful_life": 5135.771443567962
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant."
+            ],
+            "spare_parts": [
+                "Coolant Pump (CP-02)"
+            ],
+            "downtime_est": "2-4 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 99.5% Health. Remaining useful life: 5136 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n\nSPARE PARTS:\nCoolant Pump (CP-02)\n\nESTIMATED DOWNTIME: 2-4 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 2-4 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773150068,
+        "timestamp": "2026-03-10 19:11:08",
+        "sensor_data": {
+            "temperature": 87.70109384219505,
+            "vibration": 0.9319385312436216,
+            "pressure": 103.66908593580516,
+            "hours": 6372.962476810851
+        },
+        "predictions": {
+            "failure_probability": 0.1428000734066848,
+            "health_score": 85.71999265933152,
+            "remaining_useful_life": 3512.3807905133913
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant.",
+                "Perform alignment check and tighten structural bolts."
+            ],
+            "spare_parts": [
+                "Coolant Pump (CP-02)",
+                "Main Bearing (MB-99)"
+            ],
+            "downtime_est": "6-8 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 85.7% Health. Remaining useful life: 3512 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n- Perform alignment check and tighten structural bolts.\n\nSPARE PARTS:\nCoolant Pump (CP-02), Main Bearing (MB-99)\n\nESTIMATED DOWNTIME: 6-8 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 6-8 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773150077,
+        "timestamp": "2026-03-10 19:11:17",
+        "sensor_data": {
+            "temperature": 73.93055952584653,
+            "vibration": 0.4250631506027105,
+            "pressure": 82.61734675236607,
+            "hours": 3121.494056593119
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 5695.369796546364
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 5695 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773150624,
+        "timestamp": "2026-03-10 19:20:24",
+        "sensor_data": {
+            "temperature": 82.27211941614767,
+            "vibration": 0.388057349770261,
+            "pressure": 75.37386380654493,
+            "hours": 3483.980976486464
+        },
+        "predictions": {
+            "failure_probability": 0.01,
+            "health_score": 99.0,
+            "remaining_useful_life": 5389.113776641842
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 99.0% Health. Remaining useful life: 5389 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773150632,
+        "timestamp": "2026-03-10 19:20:32",
+        "sensor_data": {
+            "temperature": 54.300986009843605,
+            "vibration": 0.8468965776009965,
+            "pressure": 120.4594314779389,
+            "hours": 3397.666412431481
+        },
+        "predictions": {
+            "failure_probability": 0.030068493150684928,
+            "health_score": 96.9931506849315,
+            "remaining_useful_life": 4826.792043394428
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Perform alignment check and tighten structural bolts."
+            ],
+            "spare_parts": [
+                "Main Bearing (MB-99)"
+            ],
+            "downtime_est": "6-8 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 97.0% Health. Remaining useful life: 4827 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Perform alignment check and tighten structural bolts.\n\nSPARE PARTS:\nMain Bearing (MB-99)\n\nESTIMATED DOWNTIME: 6-8 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 6-8 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773150642,
+        "timestamp": "2026-03-10 19:20:42",
+        "sensor_data": {
+            "temperature": 111.94656970146283,
+            "vibration": 1.170194712516626,
+            "pressure": 69.60300294472319,
+            "hours": 2811.958391770188
+        },
+        "predictions": {
+            "failure_probability": 0.88,
+            "health_score": 12.0,
+            "remaining_useful_life": 559.1064178290624
+        },
+        "maintenance_plan": {
+            "priority": "Critical",
+            "schedule": "Immediate Shutdown Required",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant.",
+                "Perform alignment check and tighten structural bolts."
+            ],
+            "spare_parts": [
+                "Main Bearing (MB-99)",
+                "Coolant Pump (CP-02)"
+            ],
+            "downtime_est": "6-8 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 12.0% Health. Remaining useful life: 559 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Critical\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n- Perform alignment check and tighten structural bolts.\n\nSPARE PARTS:\nMain Bearing (MB-99), Coolant Pump (CP-02)\n\nESTIMATED DOWNTIME: 6-8 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Critical priority. Action required Immediate Shutdown Required."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 6-8 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773162024,
+        "timestamp": "2026-03-10 22:30:24",
+        "sensor_data": {
+            "temperature": 75.0,
+            "vibration": 0.6,
+            "pressure": 110.0,
+            "hours": 2500.0
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 5241.417893673636
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 5241 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773205058,
+        "timestamp": "2026-03-11 10:27:38",
+        "sensor_data": {
+            "temperature": 78.94501331591621,
+            "vibration": 0.1854692434296888,
+            "pressure": 107.25798955219555,
+            "hours": 1592.2891388007715
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 6388.5764081082525
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 6389 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773205199,
+        "timestamp": "2026-03-11 10:29:59",
+        "sensor_data": {
+            "temperature": 90.0,
+            "vibration": 0.77,
+            "pressure": 200.0,
+            "hours": 2499.0
+        },
+        "predictions": {
+            "failure_probability": 0.625,
+            "health_score": 37.5,
+            "remaining_useful_life": 1263.334305135499
+        },
+        "maintenance_plan": {
+            "priority": "High",
+            "schedule": "Within 48 Hours",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant.",
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Seal Kit (SK-401)",
+                "Coolant Pump (CP-02)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 37.5% Health. Remaining useful life: 1263 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: High\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nSeal Kit (SK-401), Coolant Pump (CP-02)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned High priority. Action required Within 48 Hours."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773206644,
+        "timestamp": "2026-03-11 10:54:04",
+        "sensor_data": {
+            "temperature": 80.32583313775474,
+            "vibration": 0.4692867502845788,
+            "pressure": 138.59549719029746,
+            "hours": 5559.5946986890685
+        },
+        "predictions": {
+            "failure_probability": 0.005,
+            "health_score": 99.5,
+            "remaining_useful_life": 4877.367513192422
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Seal Kit (SK-401)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 99.5% Health. Remaining useful life: 4877 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nSeal Kit (SK-401)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773226112,
+        "timestamp": "2026-03-11 16:18:32",
+        "sensor_data": {
+            "temperature": 84.92619898843229,
+            "vibration": 0.5398286458032694,
+            "pressure": 105.23511396203092,
+            "hours": 3393.8765690302657
+        },
+        "predictions": {
+            "failure_probability": 0.005,
+            "health_score": 99.5,
+            "remaining_useful_life": 5370.018721526247
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 99.5% Health. Remaining useful life: 5370 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773287893,
+        "timestamp": "2026-03-12 09:28:13",
+        "sensor_data": {
+            "temperature": 63.396286282449445,
+            "vibration": 0.4781912536761853,
+            "pressure": 110.02706604931284,
+            "hours": 2188.0007436093265
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 6240.271819667338
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 6240 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773287945,
+        "timestamp": "2026-03-12 09:29:05",
+        "sensor_data": {
+            "temperature": 100.0,
+            "vibration": 0.1,
+            "pressure": 150.0,
+            "hours": 3000.0
+        },
+        "predictions": {
+            "failure_probability": 0.4,
+            "health_score": 60.0,
+            "remaining_useful_life": 4024.059817944636
+        },
+        "maintenance_plan": {
+            "priority": "Medium",
+            "schedule": "Next 7 Days",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant.",
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Coolant Pump (CP-02)",
+                "Seal Kit (SK-401)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 60.0% Health. Remaining useful life: 4024 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Medium\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nCoolant Pump (CP-02), Seal Kit (SK-401)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Medium priority. Action required Next 7 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773288210,
+        "timestamp": "2026-03-12 09:33:30",
+        "sensor_data": {
+            "temperature": 75.0,
+            "vibration": 0.6,
+            "pressure": 110.0,
+            "hours": 2500.0
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 5241.417893673636
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 5241 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773677851,
+        "timestamp": "2026-03-16 21:47:31",
+        "sensor_data": {
+            "temperature": 68.91668189554645,
+            "vibration": 0.309561420644302,
+            "pressure": 114.4926463171215,
+            "hours": 4945.308074752887
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 5544.9532286101885
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 5545 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773717058,
+        "timestamp": "2026-03-17 08:40:58",
+        "sensor_data": {
+            "temperature": 63.60721333401669,
+            "vibration": 0.4257776728330649,
+            "pressure": 59.368337429975085,
+            "hours": 2429.974701375768
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 6523.017117933246
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 6523 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773717144,
+        "timestamp": "2026-03-17 08:42:24",
+        "sensor_data": {
+            "temperature": 77.29318881623884,
+            "vibration": 0.5752459443265816,
+            "pressure": 118.6015529673497,
+            "hours": 3545.9675893326744
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 4973.087685609972
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 4973 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773717192,
+        "timestamp": "2026-03-17 08:43:12",
+        "sensor_data": {
+            "temperature": 150.0,
+            "vibration": 0.654,
+            "pressure": 250.0,
+            "hours": 4000.0
+        },
+        "predictions": {
+            "failure_probability": 0.575,
+            "health_score": 42.50000000000001,
+            "remaining_useful_life": 1551.63518133213
+        },
+        "maintenance_plan": {
+            "priority": "High",
+            "schedule": "Within 48 Hours",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant.",
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Coolant Pump (CP-02)",
+                "Seal Kit (SK-401)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 42.5% Health. Remaining useful life: 1552 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: High\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nCoolant Pump (CP-02), Seal Kit (SK-401)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned High priority. Action required Within 48 Hours."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773717339,
+        "timestamp": "2026-03-17 08:45:39",
+        "sensor_data": {
+            "temperature": 84.49238336451657,
+            "vibration": 1.3509515372717131,
+            "pressure": 93.44537220606834,
+            "hours": 6483.143375719254
+        },
+        "predictions": {
+            "failure_probability": 0.985,
+            "health_score": 1.5,
+            "remaining_useful_life": 96.6315086138546
+        },
+        "maintenance_plan": {
+            "priority": "Critical",
+            "schedule": "Immediate Shutdown Required",
+            "actions": [
+                "Perform alignment check and tighten structural bolts."
+            ],
+            "spare_parts": [
+                "Main Bearing (MB-99)"
+            ],
+            "downtime_est": "6-8 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 1.5% Health. Remaining useful life: 97 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Critical\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Perform alignment check and tighten structural bolts.\n\nSPARE PARTS:\nMain Bearing (MB-99)\n\nESTIMATED DOWNTIME: 6-8 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Critical priority. Action required Immediate Shutdown Required."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 6-8 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773719857,
+        "timestamp": "2026-03-17 09:27:37",
+        "sensor_data": {
+            "temperature": 63.876834341063,
+            "vibration": 0.6120923097990744,
+            "pressure": 113.02867520321436,
+            "hours": 4240.844359921388
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 5543.879049433749
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 5544 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773719892,
+        "timestamp": "2026-03-17 09:28:12",
+        "sensor_data": {
+            "temperature": 300.0,
+            "vibration": 7.9,
+            "pressure": 200.0,
+            "hours": 4000.0
+        },
+        "predictions": {
+            "failure_probability": 0.765,
+            "health_score": 23.5,
+            "remaining_useful_life": 1075.2583731876234
+        },
+        "maintenance_plan": {
+            "priority": "High",
+            "schedule": "Within 48 Hours",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant.",
+                "Perform alignment check and tighten structural bolts.",
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Coolant Pump (CP-02)",
+                "Main Bearing (MB-99)",
+                "Seal Kit (SK-401)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 23.5% Health. Remaining useful life: 1075 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: High\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n- Perform alignment check and tighten structural bolts.\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nCoolant Pump (CP-02), Main Bearing (MB-99), Seal Kit (SK-401)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned High priority. Action required Within 48 Hours."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773719926,
+        "timestamp": "2026-03-17 09:28:46",
+        "sensor_data": {
+            "temperature": 500.0,
+            "vibration": 20.9,
+            "pressure": 500.0,
+            "hours": 6000.0
+        },
+        "predictions": {
+            "failure_probability": 0.86,
+            "health_score": 14.0,
+            "remaining_useful_life": 634.5651889902997
+        },
+        "maintenance_plan": {
+            "priority": "Critical",
+            "schedule": "Immediate Shutdown Required",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant.",
+                "Perform alignment check and tighten structural bolts.",
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Coolant Pump (CP-02)",
+                "Main Bearing (MB-99)",
+                "Seal Kit (SK-401)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 14.0% Health. Remaining useful life: 635 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Critical\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n- Perform alignment check and tighten structural bolts.\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nCoolant Pump (CP-02), Main Bearing (MB-99), Seal Kit (SK-401)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Critical priority. Action required Immediate Shutdown Required."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773719938,
+        "timestamp": "2026-03-17 09:28:58",
+        "sensor_data": {
+            "temperature": 500.0,
+            "vibration": 20.9,
+            "pressure": 500.0,
+            "hours": 10000.0
+        },
+        "predictions": {
+            "failure_probability": 0.88,
+            "health_score": 12.0,
+            "remaining_useful_life": 235.21176689887542
+        },
+        "maintenance_plan": {
+            "priority": "Critical",
+            "schedule": "Immediate Shutdown Required",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant.",
+                "Perform alignment check and tighten structural bolts.",
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Coolant Pump (CP-02)",
+                "Main Bearing (MB-99)",
+                "Seal Kit (SK-401)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 12.0% Health. Remaining useful life: 235 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Critical\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n- Perform alignment check and tighten structural bolts.\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nCoolant Pump (CP-02), Main Bearing (MB-99), Seal Kit (SK-401)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Critical priority. Action required Immediate Shutdown Required."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1773728699,
+        "timestamp": "2026-03-17 11:54:59",
+        "sensor_data": {
+            "temperature": 54.44238565090947,
+            "vibration": 0.4589232851200928,
+            "pressure": 156.92802647986798,
+            "hours": 7117.74758654048
+        },
+        "predictions": {
+            "failure_probability": 0.005,
+            "health_score": 99.5,
+            "remaining_useful_life": 4800.280131339524
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Seal Kit (SK-401)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 99.5% Health. Remaining useful life: 4800 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nSeal Kit (SK-401)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1774258459,
+        "timestamp": "2026-03-23 15:04:19",
+        "sensor_data": {
+            "temperature": 76.99742649855668,
+            "vibration": 0.4856288138181379,
+            "pressure": 142.1039603041905,
+            "hours": 5227.92474756312
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 5060.231733610875
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Seal Kit (SK-401)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 100.0% Health. Remaining useful life: 5060 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nSeal Kit (SK-401)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1774593722,
+        "timestamp": "2026-03-27 12:12:02",
+        "sensor_data": {
+            "temperature": 200.0,
+            "vibration": 45.0,
+            "pressure": 250.0,
+            "hours": 3000.0
+        },
+        "predictions": {
+            "failure_probability": 0.785,
+            "health_score": 21.5,
+            "remaining_useful_life": 1230.8961302630446
+        },
+        "maintenance_plan": {
+            "priority": "High",
+            "schedule": "Within 48 Hours",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant.",
+                "Perform alignment check and tighten structural bolts.",
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Main Bearing (MB-99)",
+                "Seal Kit (SK-401)",
+                "Coolant Pump (CP-02)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 21.5% Health. Remaining useful life: 1231 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: High\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n- Perform alignment check and tighten structural bolts.\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nMain Bearing (MB-99), Seal Kit (SK-401), Coolant Pump (CP-02)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned High priority. Action required Within 48 Hours."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1774595415,
+        "timestamp": "2026-03-27 12:40:15",
+        "sensor_data": {
+            "temperature": 500.0,
+            "vibration": 30.5,
+            "pressure": 300.0,
+            "hours": 6000.0
+        },
+        "predictions": {
+            "failure_probability": 0.86,
+            "health_score": 14.0,
+            "remaining_useful_life": 634.5651889902997
+        },
+        "maintenance_plan": {
+            "priority": "Critical",
+            "schedule": "Immediate Shutdown Required",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant.",
+                "Perform alignment check and tighten structural bolts.",
+                "Depressurize and replace worn hydraulic seals."
+            ],
+            "spare_parts": [
+                "Coolant Pump (CP-02)",
+                "Seal Kit (SK-401)",
+                "Main Bearing (MB-99)"
+            ],
+            "downtime_est": "3 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 14.0% Health. Remaining useful life: 635 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Critical\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n- Perform alignment check and tighten structural bolts.\n- Depressurize and replace worn hydraulic seals.\n\nSPARE PARTS:\nCoolant Pump (CP-02), Seal Kit (SK-401), Main Bearing (MB-99)\n\nESTIMATED DOWNTIME: 3 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Critical priority. Action required Immediate Shutdown Required."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 3 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1774597320,
+        "timestamp": "2026-03-27 13:12:00",
+        "sensor_data": {
+            "temperature": 55.0684687978081,
+            "vibration": 0.4634338257351884,
+            "pressure": 105.60512503956372,
+            "hours": 6381.917674143336
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 5382.892960278696
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 5383 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1774597991,
+        "timestamp": "2026-03-27 13:23:11",
+        "sensor_data": {
+            "temperature": 86.1141305703797,
+            "vibration": 1.0623963434403962,
+            "pressure": 88.0150288486697,
+            "hours": 1201.9084233567908
+        },
+        "predictions": {
+            "failure_probability": 0.12,
+            "health_score": 88.0,
+            "remaining_useful_life": 3717.911701057035
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Inspect cooling fins and replace pump lubricant.",
+                "Perform alignment check and tighten structural bolts."
+            ],
+            "spare_parts": [
+                "Main Bearing (MB-99)",
+                "Coolant Pump (CP-02)"
+            ],
+            "downtime_est": "6-8 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 88.0% Health. Remaining useful life: 3718 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Inspect cooling fins and replace pump lubricant.\n- Perform alignment check and tighten structural bolts.\n\nSPARE PARTS:\nMain Bearing (MB-99), Coolant Pump (CP-02)\n\nESTIMATED DOWNTIME: 6-8 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 6-8 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1774598371,
+        "timestamp": "2026-03-27 13:29:31",
+        "sensor_data": {
+            "temperature": 55.06175925277248,
+            "vibration": 0.442055293561523,
+            "pressure": 102.26318084026988,
+            "hours": 5560.082213836518
+        },
+        "predictions": {
+            "failure_probability": 0.0,
+            "health_score": 100.0,
+            "remaining_useful_life": 5285.071666287574
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 100.0% Health. Remaining useful life: 5285 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1775018638,
+        "timestamp": "2026-04-01 10:13:58",
+        "sensor_data": {
+            "temperature": 82.90253127207396,
+            "vibration": 0.3866040268360295,
+            "pressure": 125.92620165707072,
+            "hours": 7360.916474736559
+        },
+        "predictions": {
+            "failure_probability": 0.005,
+            "health_score": 99.5,
+            "remaining_useful_life": 4547.274202374079
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 99.5% Health. Remaining useful life: 4547 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1775704926,
+        "timestamp": "2026-04-09 08:52:06",
+        "sensor_data": {
+            "temperature": 68.25254964910833,
+            "vibration": 0.6124625521691683,
+            "pressure": 108.56971981454036,
+            "hours": 1811.6359696059696
+        },
+        "predictions": {
+            "failure_probability": 0.05,
+            "health_score": 95.0,
+            "remaining_useful_life": 4500.0
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Routine sensor calibration and cleaning."
+            ],
+            "spare_parts": [
+                "Standard Filter Kit"
+            ],
+            "downtime_est": "0 hours"
+        },
+        "diagnostic_explanation": "Nominal operations detected.",
+        "tech_alert": "Uplink Alert [STABLE]: System at 95.0% Health. Remaining useful life: 4500 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: STABLE\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nNominal operations detected.\n\nRECOMMENDED ACTIONS:\n- Routine sensor calibration and cleaning.\n\nSPARE PARTS:\nStandard Filter Kit\n\nESTIMATED DOWNTIME: 0 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: All systems vertical."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 0 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    },
+    {
+        "id": 1775796955,
+        "timestamp": "2026-04-10 10:25:55",
+        "sensor_data": {
+            "temperature": 84.49238336451657,
+            "vibration": 1.3509515372717131,
+            "pressure": 93.44537220606834,
+            "hours": 6483.143375719254
+        },
+        "predictions": {
+            "failure_probability": 0.05,
+            "health_score": 95.0,
+            "remaining_useful_life": 4500.0
+        },
+        "maintenance_plan": {
+            "priority": "Low",
+            "schedule": "Next 30 Days",
+            "actions": [
+                "Perform alignment check and tighten structural bolts."
+            ],
+            "spare_parts": [
+                "Main Bearing (MB-99)"
+            ],
+            "downtime_est": "6-8 hours"
+        },
+        "diagnostic_explanation": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.",
+        "tech_alert": "Uplink Alert [ACTION_REQUIRED]: System at 95.0% Health. Remaining useful life: 4500 hrs.",
+        "report_content": "\n========================================\nINDUSTRIAL AI PROTOCOL REPORT\n========================================\nSTATUS: ACTION_REQUIRED\nPRIORITY: Low\n----------------------------------------\nDIAGNOSIS:\nDiagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations.\n\nRECOMMENDED ACTIONS:\n- Perform alignment check and tighten structural bolts.\n\nSPARE PARTS:\nMain Bearing (MB-99)\n\nESTIMATED DOWNTIME: 6-8 hours\n========================================\n        ",
+        "agent_steps": [
+            {
+                "agent": "Monitoring",
+                "output": "Monitoring Agent: Anomaly detected!"
+            },
+            {
+                "agent": "Diagnostic",
+                "output": "Diagnostic Agent: [Offline] Root cause analysis suggests potential thermal stress and mechanical wear based on threshold violations."
+            },
+            {
+                "agent": "Planning",
+                "output": "Planning Agent: Maintenance assigned Low priority. Action required Next 30 Days."
+            },
+            {
+                "agent": "Action",
+                "output": "Action Agent: Resource allocation complete. Estimated downtime: 6-8 hours."
+            },
+            {
+                "agent": "Communication",
+                "output": "Communication Agent: Report synthesized for technical downlink."
+            }
+        ]
+    }
+]

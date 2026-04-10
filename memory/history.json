@@ -1,0 +1,166 @@
+[
+    {
+        "timestamp": "2026-02-23T21:55:04.181723",
+        "sensor_input": {
+            "temperature": 94.7570680162724,
+            "vibration": 0.49463327975134924,
+            "pressure": 126.18327286972874,
+            "usage_hours": 4500
+        },
+        "predictions": {
+            "failure_probability": 1.0,
+            "rul": 97.96568329903376
+        },
+        "agent_steps": [
+            {
+                "agent": "Monitoring Agent",
+                "output": "High failure probability detected: 100.00%"
+            },
+            {
+                "agent": "Diagnostic Agent",
+                "output": "Root Cause Analysis: High failure probability detected: 100.00%. Excessive heat suggests a cooling system failure or friction in bearings. The combination of these factors points to a high risk of catastrophic failure if not addressed."
+            },
+            {
+                "agent": "Planning Agent",
+                "output": "CRITICAL: Immediate component isolation recommended. | STEP 1: Schedule technician for bearing assembly inspection. | STEP 2: Provision vibration damping kit VDK-09. | STEP 3: Execute lubricant flush and replacement within 24 operational hours."
+            },
+            {
+                "agent": "Action Recommendation Agent",
+                "output": "PREPARE ASSETS: [Parts: Thermal Paste, Bearing Kit XJ-200, Synthetic Lubricant] | [Tools: Infrared Thermometer, Vibration Analyzer, Torque Wrench]"
+            },
+            {
+                "agent": "Communication Agent",
+                "output": "Alert sent to Maintenance Supervisor: High failure probability detected: 100.00%"
+            }
+        ],
+        "status": "Critical"
+    },
+    {
+        "timestamp": "2026-02-23T21:55:04.683214",
+        "sensor_input": {
+            "temperature": 93.17403629470509,
+            "vibration": 0.6080815880648369,
+            "pressure": 115.68201514702312,
+            "usage_hours": 4500
+        },
+        "predictions": {
+            "failure_probability": 0.99,
+            "rul": 30.459230412460478
+        },
+        "agent_steps": [
+            {
+                "agent": "Monitoring Agent",
+                "output": "High failure probability detected: 99.00%"
+            },
+            {
+                "agent": "Diagnostic Agent",
+                "output": "Root Cause Analysis: High failure probability detected: 99.00%. Excessive heat suggests a cooling system failure or friction in bearings. The combination of these factors points to a high risk of catastrophic failure if not addressed."
+            },
+            {
+                "agent": "Planning Agent",
+                "output": "CRITICAL: Immediate component isolation recommended. | STEP 1: Schedule technician for bearing assembly inspection. | STEP 2: Provision vibration damping kit VDK-09. | STEP 3: Execute lubricant flush and replacement within 24 operational hours."
+            },
+            {
+                "agent": "Action Recommendation Agent",
+                "output": "PREPARE ASSETS: [Parts: Thermal Paste, Bearing Kit XJ-200, Synthetic Lubricant] | [Tools: Infrared Thermometer, Vibration Analyzer, Torque Wrench]"
+            },
+            {
+                "agent": "Communication Agent",
+                "output": "Alert sent to Maintenance Supervisor: High failure probability detected: 99.00%"
+            }
+        ],
+        "status": "Critical"
+    },
+    {
+        "timestamp": "2026-02-23T21:58:26.694730",
+        "sensor_input": {
+            "temperature": 75.78858813438184,
+            "vibration": 0.703475938867767,
+            "pressure": 127.66164122064765,
+            "usage_hours": 4500
+        },
+        "predictions": {
+            "failure_probability": 1.0,
+            "rul": 100.06084409762427
+        },
+        "agent_steps": [
+            {
+                "agent": "Monitoring Agent",
+                "output": "High failure probability detected: 100.00%"
+            },
+            {
+                "agent": "Diagnostic Agent",
+                "output": "Root Cause Analysis: High failure probability detected: 100.00%. High vibration indicates possible misalignment or mechanical imbalance. The combination of these factors points to a high risk of catastrophic failure if not addressed."
+            },
+            {
+                "agent": "Planning Agent",
+                "output": "CRITICAL: Immediate component isolation recommended. | STEP 1: Schedule technician for bearing assembly inspection. | STEP 2: Provision vibration damping kit VDK-09. | STEP 3: Execute lubricant flush and replacement within 24 operational hours."
+            },
+            {
+                "agent": "Action Recommendation Agent",
+                "output": "PREPARE ASSETS: [Parts: Thermal Paste, Bearing Kit XJ-200, Synthetic Lubricant] | [Tools: Infrared Thermometer, Vibration Analyzer, Torque Wrench]"
+            },
+            {
+                "agent": "Communication Agent",
+                "output": "Alert sent to Maintenance Supervisor: High failure probability detected: 100.00%"
+            }
+        ],
+        "status": "Critical"
+    },
+    {
+        "timestamp": "2026-02-23T21:58:55.563665",
+        "sensor_input": {
+            "temperature": 70,
+            "vibration": 0.5,
+            "pressure": 100,
+            "usage_hours": 4000
+        },
+        "predictions": {
+            "failure_probability": 0.31,
+            "rul": 341.26013343430094
+        },
+        "agent_steps": [
+            {
+                "agent": "Monitoring Agent",
+                "output": "Systems operating within normal parameters."
+            }
+        ],
+        "status": "Normal"
+    },
+    {
+        "timestamp": "2026-02-23T22:09:52.966578",
+        "sensor_input": {
+            "temperature": 83.60434831091112,
+            "vibration": 0.6151153869316565,
+            "pressure": 101.87470219691934,
+            "usage_hours": 4500
+        },
+        "predictions": {
+            "failure_probability": 1.0,
+            "rul": 124.89860726141288
+        },
+        "agent_steps": [
+            {
+                "agent": "Monitoring Agent",
+                "output": "High failure probability detected: 100.00%"
+            },
+            {
+                "agent": "Diagnostic Agent",
+                "output": "Root Cause Analysis: High failure probability detected: 100.00%. The combination of these factors points to a high risk of catastrophic failure if not addressed."
+            },
+            {
+                "agent": "Planning Agent",
+                "output": "CRITICAL: Immediate component isolation recommended. | STEP 1: Schedule technician for bearing assembly inspection. | STEP 2: Provision vibration damping kit VDK-09. | STEP 3: Execute lubricant flush and replacement within 24 operational hours."
+            },
+            {
+                "agent": "Action Recommendation Agent",
+                "output": "PREPARE ASSETS: [Parts: Thermal Paste, Bearing Kit XJ-200, Synthetic Lubricant] | [Tools: Infrared Thermometer, Vibration Analyzer, Torque Wrench]"
+            },
+            {
+                "agent": "Communication Agent",
+                "output": "Alert sent to Maintenance Supervisor: High failure probability detected: 100.00%"
+            }
+        ],
+        "status": "Critical"
+    }
+]

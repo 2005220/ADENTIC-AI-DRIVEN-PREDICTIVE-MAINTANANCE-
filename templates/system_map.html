@@ -1,0 +1,115 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<div class="position-relative overflow-hidden">
+    <div class="scanning-overlay"></div>
+    <div class="container-fluid py-4 px-lg-5 position-relative">
+        <div class="d-flex justify-content-between align-items-baseline mb-5">
+            <div>
+                <div class="text-secondary fw-bold small mb-1" style="font-size: 0.6rem; letter-spacing: 0.3em;">
+                    TOPOLOGICAL_LOGIC // VER_5.1</div>
+                <h1 class="display-5 mb-0 text-white brand-font">SYSTEM <span
+                        style="color: var(--titanium-dark);">MAP</span></h1>
+                <p class="text-secondary small font-orbitron" style="font-size: 0.6rem; letter-spacing: 0.1em;">
+                    TOPOLOGY_VERIFIED // SECURE_NODE_ALPHA</p>
+            </div>
+            <div class="glass-panel px-4 py-3 border-secondary border-opacity-10">
+                <span class="text-secondary fw-bold small tracking-widest" style="font-size: 0.6rem;">ACTIVE_DATA_NODES:
+                    <span class="gold-accent">12</span></span>
+            </div>
+        </div>
+
+        <div class="glass-panel overflow-hidden position-relative mb-4"
+            style="height: 65vh; background: rgba(0,0,0,0.2);">
+            <svg class="w-100 h-100 p-5" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet">
+                <defs>
+                    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148, 163, 184, 0.05)" stroke-width="0.5" />
+                    </pattern>
+                </defs>
+
+                <!-- Topology Grids -->
+                <rect width="800" height="500" fill="url(#gridPattern)" />
+
+                <!-- Connection Paths -->
+                <path d="M150 250 L400 150 M150 250 L400 350 M400 150 L650 250 M400 350 L650 250" fill="none"
+                    stroke="var(--titanium-dark)" stroke-width="1" stroke-dasharray="10 5" />
+
+                <!-- Flow Agents -->
+                <circle r="3" fill="var(--accent-gold)" class="gold-pulse">
+                    <animateMotion dur="4s" repeatCount="indefinite" path="M150 250 L400 150 L650 250" />
+                </circle>
+                <circle r="3" fill="var(--accent-gold)" class="gold-pulse">
+                    <animateMotion dur="4s" repeatCount="indefinite" path="M150 250 L400 350 L650 250" begin="2s" />
+                </circle>
+
+                <!-- Node Points -->
+                {% for node in [
+                {'x': 150, 'y': 250, 'lbl': 'GATEWAY_E1'},
+                {'x': 400, 'y': 150, 'lbl': 'CORE_LOGIC'},
+                {'x': 400, 'y': 350, 'lbl': 'AUX_PROCESS'},
+                {'x': 650, 'y': 250, 'lbl': 'REPORT_GATE'}
+                ] %}
+                <g transform="translate({{ node.x }}, {{ node.y }})">
+                    <rect x="-45" y="-15" width="90" height="30" fill="var(--bg-dark)" stroke="var(--titanium-border)"
+                        stroke-width="1" rx="2" />
+                    <text y="35" text-anchor="middle" class="brand-font" fill="var(--text-secondary)" font-size="9"
+                        style="letter-spacing: 0.1em;">{{ node.lbl }}</text>
+                    <circle r="3" fill="var(--accent-gold)" class="gold-pulse" />
+                </g>
+                {% endfor %}
+            </svg>
+
+            <div class="glass-panel p-3 d-flex justify-content-around text-center border-0 border-top rounded-0"
+                style="background: rgba(15, 23, 42, 0.8);">
+                <div>
+                    <div class="text-secondary small brand-font mb-1"
+                        style="font-size: 0.55rem; letter-spacing: 0.1em;">CORE OPS LOAD</div>
+                    <div class="h5 mb-0 gold-accent fw-bold" style="font-family: 'Bebas Neue';">84.2%</div>
+                </div>
+                <div class="border-start border-white border-opacity-10 ps-4">
+                    <div class="text-secondary small brand-font mb-1"
+                        style="font-size: 0.55rem; letter-spacing: 0.1em;">SYSTEM TEMP</div>
+                    <div class="h5 mb-0 text-white fw-bold" style="font-family: 'Bebas Neue';">62.5°C</div>
+                </div>
+                <div class="border-start border-white border-opacity-10 ps-4">
+                    <div class="text-secondary small brand-font mb-1"
+                        style="font-size: 0.55rem; letter-spacing: 0.1em;">VIBRATION RMS</div>
+                    <div class="h5 mb-0 text-white fw-bold" style="font-family: 'Bebas Neue';">0.42g</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+</div>
+
+<style>
+    .node-group:hover rect,
+    .node-group:hover circle {
+        stroke: var(--accent-cyan);
+        stroke-width: 3;
+        transition: 0.3s;
+        filter: drop-shadow(0 0 10px var(--accent-cyan));
+    }
+
+    .blinker {
+        animation: blink 2s infinite;
+        filter: drop-shadow(0 0 8px #10b981);
+    }
+
+    @keyframes blink {
+
+        0%,
+        100% {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        50% {
+            opacity: 0.3;
+            transform: scale(0.9);
+        }
+    }
+</style>
+{% endblock %}
